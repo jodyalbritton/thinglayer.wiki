@@ -64,12 +64,19 @@ If you are going to work in your home directory:
 
 `cd ~`
 Create a projects folder
+
 `mkdir projects`
+
 Move into the projects folder
+
 `cd ~/projects`
+
 Clone the thinglayer repository
+
 `git clone https://github.com/jodyalbritton/thinglayer.git`
+
 Move into the the newly created directory
+
 `cd thinglayer`
 
 Generate a secret key
@@ -78,9 +85,10 @@ Generate a secret key
 
 
 You will need to create a file for holding your secrets.
+
 `nano config\application.yml`
 
-paste in the following and replace the keys with your keys. You can find the SmartThings secret key in the SmartThings developer console. 
+Paste in the following and replace the key/secret pairs with your key/secret pairs . You can find the SmartThings secret key in the SmartThings developer console. 
 
 ```yaml
 
