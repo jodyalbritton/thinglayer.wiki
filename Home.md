@@ -109,6 +109,7 @@ SECRET_KEY_BASE: "YOUR RANDOMLY ASSIGNED SECRET"
 
 
 Run bundle install to download the required ruby gems.
+
 `bundle install`
 
 Create the database
