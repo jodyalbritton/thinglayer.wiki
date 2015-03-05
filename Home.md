@@ -82,11 +82,13 @@ You will need to create a file for holding your secrets.
 
 paste in the following and replace the keys with your keys. You can find the SmartThings secret key in the SmartThings developer console. 
 
-`ST_CLIENT_ID: "YOUR SMARTTHINGS KEY"
- ST_CLIENT_SECRET: "YOUR SMARTTHINGS SECRET"
+```yaml
 
- THINGLAYER_DATABASE_PASSWORD: "YOUR MYSQL DATABASE PASSWORD"
- SECRET_KEY_BASE: "YOUR RANDOMLY ASSIGNED SECRET"`
+ST_CLIENT_ID: "YOUR SMARTTHINGS KEY"
+ST_CLIENT_SECRET: "YOUR SMARTTHINGS SECRET"
+THINGLAYER_DATABASE_PASSWORD: "YOUR MYSQL DATABASE PASSWORD"
+SECRET_KEY_BASE: "YOUR RANDOMLY ASSIGNED SECRET"
+```
 
 
 Run bundle install to download the required ruby gems.
@@ -95,7 +97,6 @@ Run bundle install to download the required ruby gems.
 Run your server and and navigate to http://your_server_address:3000 in your browser of choice.
 
 `rails s`
-
 
 
 
