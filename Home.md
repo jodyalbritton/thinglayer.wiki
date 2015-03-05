@@ -111,6 +111,15 @@ SECRET_KEY_BASE: "YOUR RANDOMLY ASSIGNED SECRET"
 Run bundle install to download the required ruby gems.
 `bundle install`
 
+Create the database
+
+`rake db:create`
+
+Run the migration
+
+`rake db:migrate`
+
+
 Run your server and and navigate to http://your_server_address:3000 in your browser of choice.
 
 `rails s`
