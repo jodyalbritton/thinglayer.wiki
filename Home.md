@@ -9,8 +9,12 @@ The required software and services:
 * Server (VPS or Local will work)
 * Ruby 2.1.2 
 * MySql Server 
-* Redis Server
 * Firebase Account (Free account will work for testing)
+
+Get a free firebase account 
+
+https://www.firebase.com/
+
 
 For a single user instance, the smallest droplet available on Digital Ocean will suffice. 
 
