@@ -18,6 +18,10 @@ https://www.firebase.com/
 
 For a single user instance, the smallest droplet available on Digital Ocean will suffice. 
 
+https://www.digitalocean.com/pricing/
+
+The five dollar plan will work or you can use your own server. 
+
 
 ## Installation
 
@@ -110,7 +114,6 @@ Run bundle install to download the required ruby gems.
 Run your server and and navigate to http://your_server_address:3000 in your browser of choice.
 
 `rails s`
-
 
 
 
