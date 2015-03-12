@@ -37,7 +37,7 @@ Ensure that you can SSH into your box. Replace "192.168.1.10" with the address o
 Once you have access you need to update the system. If you are using the root account, which you shouldn't,  you don't need to use sudo. There are lots of tutorials on how to create your first account out there so I will not rehash this. 
 
 `sudo apt-get update`
-`suod apt-get dist-upgrade`
+`sudo apt-get dist-upgrade`
 
 Install git so that we can fetch packages later
 
