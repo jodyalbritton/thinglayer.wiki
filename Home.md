@@ -120,6 +120,10 @@ Run the migration
 
 `rake db:migrate`
 
+Install and start redis server
+
+`sudo apt-get intall redis-server`
+`redis-server`
 
 Run your server and and navigate to http://your_server_address:3000 in your browser of choice.
 
