@@ -87,16 +87,13 @@ Move into the the newly created directory
 
 `cd thinglayer`
 
-Generate a secret key
-
-`rake secret`
-
-
 You will need to create a file for holding your secrets.
 
 `nano config\application.yml`
 
-Paste in the following and replace the key/secret pairs with your key/secret pairs . You can find the SmartThings secret key in the SmartThings developer console. 
+Paste in the following and replace the key/secret pairs with your key/secret pairs.
+* You can find the SmartThings id and secret in the SmartThings developer console.
+* Your firebase secret can be found in your firebase app dashboard under secrets.
 
 ```yaml
 
@@ -104,7 +101,7 @@ ST_CLIENT_ID: "YOUR SMARTTHINGS KEY"
 ST_CLIENT_SECRET: "YOUR SMARTTHINGS SECRET"
 FIREBASE_URL: "https://YOUR_INSTANCE.firebaseio.com"
 THINGLAYER_DATABASE_PASSWORD: "YOUR MYSQL DATABASE PASSWORD"
-SECRET_KEY_BASE: "YOUR RANDOMLY ASSIGNED SECRET"
+SECRET_KEY_BASE: "YOUR FIREBASE ASSIGNED SECRET"
 ```
 
 
