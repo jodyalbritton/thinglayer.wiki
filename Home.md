@@ -93,6 +93,7 @@ You will need to create a file for holding your secrets.
 
 Paste in the following and replace the key/secret pairs with your key/secret pairs.
 * You can find the SmartThings id and secret in the SmartThings developer console.
+* * https://graph.api.smartthings.com -> My Smart Apps -> Thing Layer -> App Settings -> OAuth.
 * Your firebase secret can be found in your firebase app dashboard under secrets.
 
 ```yaml
